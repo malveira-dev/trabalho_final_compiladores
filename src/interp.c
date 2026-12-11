@@ -176,6 +176,19 @@ static void ler_variavel(No *c) {
         erro_exec(c->linha, "não há mais dados de entrada para leia de ", c->nome);
     linha[strcspn(linha, "\r\n")] = '\0';
 
+    /* remove o BOM UTF-8 que o PowerShell coloca na entrada redirecionada */
+    if ((unsigned char)linha[0] == 0xEF && (unsigned char)linha[1] == 0xBB &&
+        (unsigned char)linha[2] == 0xBF)
+        memmove(linha, linha + 3, strlen(linha + 3) + 1);
+
+    /* para numeros e logicos, ignora espacos nas pontas ("  5 " -> "5") */
+    if (var->valor.tipo != TIPO_TEXTO) {
+        size_t n = strlen(linha);
+        while (n > 0 && (linha[n - 1] == ' ' || linha[n - 1] == '\t')) linha[--n] = '\0';
+        size_t ini = strspn(linha, " \t");
+        if (ini > 0) memmove(linha, linha + ini, strlen(linha + ini) + 1);
+    }
+
     switch (var->valor.tipo) {
     case TIPO_INTEIRO: {
         long x = strtol(linha, &fim, 10);
