@@ -2,8 +2,11 @@
 
 Trabalho Final de Compiladores (PUC Goiás).
 
-**Alunos:** ______________________ **Data:** ___/___/______
-**Vídeo (Teams, com transcrição):** _link aqui_
+**Alunos:** Gabriel Alves e Iago Malveira
+
+**Data:** 11/12/2026
+
+**Vídeo (Teams, com transcrição):** https://teams.microsoft.com/l/meetingrecap?driveId=b%21hofK9M5wc0-qFlyctoPFZTvSkt2mdZVJg533vfVaP-sZOViDu6M3TbWfaJcy30YJ&driveItemId=01FLT664X5QGMEWOMKENBY33LEWZY7ZOI3&sitePath=https%3A%2F%2Fpucdegoias-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2F20231002800235_pucgo_edu_br%2FIQD9gZhLOYojQ43tZLZx_LkbAZQzqLoBusrBAbM2FRPAobk&fileUrl=https%3A%2F%2Fpucdegoias-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2F20231002800235_pucgo_edu_br%2FIQD9gZhLOYojQ43tZLZx_LkbAZQzqLoBusrBAbM2FRPAobk&threadId=19%3A6cef5fa8-25ed-4301-9e02-940f1407c7a7_72e2226c-9286-40e7-9611-9db91567f225%40unq.gbl.spaces&callId=18ffefd7-03a9-41aa-ac11-a2b6c4c53781&threadType=OneOnOneChat&meetingType=Unknown&subType=RecapSharingLink_RecapChiclet&recapType=RecordingAndTranscript
 
 ## 1. Finalidade da linguagem
 
@@ -133,7 +136,6 @@ Resultado atual: **23 testes OK, 0 falhas.**
 - [docs/TOKENS.md](docs/TOKENS.md): lista dos tokens reconhecidos
 - [docs/GRAMATICA.md](docs/GRAMATICA.md): a gramática livre de contexto e como o parser a implementa
 - [docs/SEMANTICA.md](docs/SEMANTICA.md): as regras semânticas e a diferença entre erro sintático e semântico
-- [docs/ROTEIRO_VIDEO.md](docs/ROTEIRO_VIDEO.md): o roteiro do vídeo
 
 ## 6. Estrutura do projeto
 
